@@ -1,0 +1,15 @@
+[package]
+name = "ratatui-bench"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ratatui-bench"
+path = "src/main.rs"
+
+[dependencies]
+# ratatui 0.28 ships with crossterm 0.28 as its default backend.
+# If your toolchain has resolved to a different patch, update both to match.
+ratatui = { version = "0.28", features = ["crossterm"] }
+crossterm = "0.28"
+clap = { version = "4", features = ["derive"] }

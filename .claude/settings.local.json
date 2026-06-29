@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun --version)",
+      "Bash(cargo --version)",
+      "Bash(rustc --version)",
+      "Bash(/home/paul/.cargo/bin/cargo --version)",
+      "Bash(/home/paul/.cargo/bin/rustc --version)",
+      "Bash(/home/paul/.nvm/versions/node/v24.18.0/bin/node --version)",
+      "Bash(/home/paul/.nvm/versions/node/v24.18.0/bin/bun install *)",
+      "Bash(/home/paul/.cargo/bin/cargo build *)",
+      "Bash(/home/paul/.nvm/versions/node/v24.18.0/bin/bun x *)",
+      "Bash(/home/paul/.nvm/versions/node/v24.18.0/bin/bun add *)",
+      "Bash(/home/paul/Source/ConsoleTest/ratatui-bench/target/release/ratatui-bench *)",
+      "Bash(/home/paul/.nvm/versions/node/v24.18.0/bin/bun src/index.tsx --help)",
+      "WebSearch",
+      "WebFetch(domain:wick3dr0se.github.io)",
+      "WebFetch(domain:griffen.codes)",
+      "WebFetch(domain:rosettacode.org)"
+    ]
+  }
+}

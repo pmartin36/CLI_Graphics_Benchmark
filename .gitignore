@@ -1,0 +1,10 @@
+# Node
+ink-bench/node_modules/
+ink-bench/dist/
+
+# Rust
+ratatui-bench/target/
+
+# Misc
+.DS_Store
+*.log
